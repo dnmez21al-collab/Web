@@ -6,21 +6,20 @@
   <title>LUNA — Menü</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-        
+    <style>
     :root {
+      color-scheme: light only;
       --bg: #faf7f0;
       --surface: #fffefb;
       --card: #ffffff;
-      --text: #3a3228;
-      --muted: #8a7f72;
-      --gold: #b89f82;
-      --line: rgba(184, 159, 130, 0.22);
+      --text: #2c2419;
+      --muted: #766855;
+      --gold: #9a6b3a;
+      --line: rgba(154, 107, 58, 0.22);
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background: radial-gradient(circle at top, #221c15 0%, var(--bg) 55%);
+      background: linear-gradient(180deg, #ffffff 0%, #faf6ec 55%, #f3ead6 100%);
       color: var(--text);
       font-family: 'Plus Jakarta Sans', sans-serif;
       min-height: 100vh;
@@ -29,23 +28,24 @@
     .wrap { max-width: 520px; margin: 0 auto; }
     header { text-align: center; padding: 12px 0 24px; border-bottom: 1px solid var(--line); }
     .tag { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
-    h1 { font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1; letter-spacing: 2px; font-weight: 700; }
+    h1 { font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1; letter-spacing: 2px; font-weight: 700; color: #241c14; }
     .sub { color: var(--muted); font-size: 13px; margin-top: 8px; }
-    .controls { position: sticky; top: 0; z-index: 10; background: rgba(14, 13, 12, 0.88); backdrop-filter: blur(10px); padding: 14px 0 12px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
+    .controls { position: sticky; top: 0; z-index: 10; background: rgba(255, 254, 251, 0.94); backdrop-filter: blur(10px); padding: 14px 0 12px; margin-bottom: 18px; border-bottom: 1px solid var(--line); }
     .search { width: 100%; background: var(--surface); border: 1px solid var(--line); color: var(--text); padding: 11px 14px; border-radius: 12px; font-size: 14px; outline: none; margin-bottom: 10px; }
     .tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
     .tabs::-webkit-scrollbar { display: none; }
     .tab { background: var(--surface); color: var(--muted); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: 13px; white-space: nowrap; cursor: pointer; }
-    .tab.active { background: var(--gold); color: #14110d; border-color: var(--gold); font-weight: 600; }
+    .tab.active { background: var(--gold); color: #fffefb; border-color: var(--gold); font-weight: 600; }
     .cat-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; color: var(--gold); margin: 26px 0 12px; display: flex; align-items: center; gap: 10px; }
     .cat-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-    .card { background: var(--card); border: 1px solid rgba(255,255,255,0.05); border-radius: 16px; padding: 15px 16px; margin-bottom: 10px; display: flex; justify-content: space-between; gap: 14px; }
+    .card { background: var(--card); border: 1px solid rgba(154, 107, 58, 0.16); border-radius: 16px; padding: 15px 16px; margin-bottom: 10px; display: flex; justify-content: space-between; gap: 14px; box-shadow: 0 4px 14px rgba(154, 107, 58, 0.06); }
     .top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .name { font-weight: 600; font-size: 15px; }
-    .badge { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; padding: 2px 7px; border-radius: 999px; background: rgba(200, 125, 85, 0.16); color: var(--gold); border: 1px solid rgba(200, 125, 85, 0.35); }
+    .badge { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; padding: 2px 7px; border-radius: 999px; background: rgba(154, 107, 58, 0.14); color: var(--gold); border: 1px solid rgba(154, 107, 58, 0.32); }
     .desc { color: var(--muted); font-size: 13px; margin-top: 5px; line-height: 1.45; }
     .price { font-weight: 600; font-size: 15px; color: var(--gold); white-space: nowrap; font-variant-numeric: tabular-nums; }
   </style>
+
 </head>
 <body>
   <div class="wrap">
