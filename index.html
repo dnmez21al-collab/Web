@@ -4,24 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LUNA — Menü</title>
-  <a
-  href="https://www.instagram.com/reel/DcEbSK6MdP3/?dmpr=MWkxenkxcndkb2U1eA=="
-  target="_blank"
-  rel="noopener noreferrer"
-  style="
-    display: block;
-    text-align: center;
-    margin: 15px 0;
-    padding: 10px 13px;
-    border-radius: 12px;
-    background: #c87d55;
-    color: #14110d;
-    font-weight: 500;
-    text-decoration: none;
-  "
->
-  İnstagram>
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
@@ -66,8 +48,9 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="tag">Kalite & Ekonomi bir arada</div>
-      <h1>AYNISEFA</h1>
+      <div class="tag">Specialty Coffee & Patisserie</div>
+      <h1>LUNA</h1>
+      <p class="sub">Taze çekim kahveler, günlük el yapımı tatlılar</p>
     </header>
     <div class="controls">
       <input id="search" class="search" type="search" placeholder="Ürün veya içerik ara...">
@@ -77,14 +60,15 @@
   </div>
   <script>
     const DATA = [
-      { category: "Kahveler", items: [
-        { name: "Latte", desc: "Espresso, eşit oranda kadifemsi süt.", price: "125 ₺", badge: "yumuşak" },
+      { category: "İmza Kahveler", items: [
+        { name: "Cortado", desc: "Çift shot espresso, eşit oranda kadifemsi süt.", price: "125 ₺", badge: "Favori" },
         { name: "Spanish Latte", desc: "Espresso, soğuk süt ve yoğunlaştırılmış tatlı süt.", price: "155 ₺", badge: "Yeni" }
-      ]}
+      ]},
       { category: "Tatlılar", items: [
-        { name: "San Sebastian", desc: "İçi akışkan, yanında ılık Belçika çikolatası.", price: "240 ₺", badge: "bol çikolatalı" }
-      ]}];
-    constconst menuEl = document.getElementById("menu"), tabsEl = document.getElementById("tabs"), searchEl = document.getElementById("search");
+        { name: "San Sebastian Cheesecake", desc: "İçi akışkan, yanında ılık Belçika çikolatası.", price: "240 ₺", badge: "İmza" }
+      ]}
+    ];
+    const menuEl = document.getElementById("menu"), tabsEl = document.getElementById("tabs"), searchEl = document.getElementById("search");
     let activeCat = "Tümü";
     function renderTabs() {
       const cats = ["Tümü", ...DATA.map(d => d.category)];
